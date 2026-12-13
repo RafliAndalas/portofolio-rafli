@@ -1,0 +1,36 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g4)"/>
+
+  <!-- Coordinate frame -->
+  <rect x="130" y="64" width="540" height="340" rx="20" fill="#0B1220" stroke="#334155" stroke-width="2"/>
+  <line x1="175" y1="364" x2="630" y2="364" stroke="#475569" stroke-width="2"/>
+  <line x1="175" y1="100" x2="175" y2="364" stroke="#475569" stroke-width="2"/>
+
+  <!-- KNN Cluster radius -->
+  <circle cx="420" cy="220" r="88" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-dasharray="6 6" stroke-width="2"/>
+
+  <!-- Cluster A points -->
+  <circle cx="260" cy="290" r="10" fill="#38BDF8"/>
+  <circle cx="290" cy="315" r="10" fill="#38BDF8"/>
+  <circle cx="240" cy="328" r="10" fill="#38BDF8"/>
+  <circle cx="315" cy="276" r="10" fill="#38BDF8"/>
+
+  <!-- Cluster B points (neighbors) -->
+  <circle cx="390" cy="186" r="10" fill="#3B82F6"/>
+  <circle cx="456" cy="198" r="10" fill="#3B82F6"/>
+  <circle cx="445" cy="258" r="10" fill="#3B82F6"/>
+  <circle cx="536" cy="146" r="10" fill="#60A5FA"/>
+  <circle cx="568" cy="182" r="10" fill="#60A5FA"/>
+
+  <!-- Query point -->
+  <circle cx="420" cy="220" r="13" fill="#F8FAFC" stroke="#3B82F6" stroke-width="4"/>
+
+  <rect x="255" y="422" width="290" height="38" rx="19" fill="#0F172A" stroke="#334155"/>
+  <text x="400" y="446" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">K-NEAREST NEIGHBOR • CLASSIFICATION</text>
+</svg>
